@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_CreateAppointment_with_ValidData</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f1148f84-51d1-4a1f-82a5-e28a3fb49315</testCaseGuid>
+</TestCaseEntity>

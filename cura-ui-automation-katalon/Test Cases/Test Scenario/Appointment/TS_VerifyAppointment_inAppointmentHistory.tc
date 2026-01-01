@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TS_VerifyAppointment_inAppointmentHistory</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>104993fb-efe5-4896-895b-06a65cf54bfc</testCaseGuid>
+</TestCaseEntity>

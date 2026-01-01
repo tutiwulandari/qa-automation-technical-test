@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_CreateAppointment_without_MandatoryFields</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>91acd6d3-d245-426a-a0b6-1b027130633b</testCaseGuid>
+</TestCaseEntity>
